@@ -18,7 +18,7 @@
 Запрещено делать прямые коммиты в ветку **develop**, изменения загружать только через **pull request**.
 
 ### Авторизация git в idea
-Для авторизации аккаунта git используем [персональный токен](https://github.com/settings/tokens).
+Для авторизации аккаунта git использовать [персональный токен](https://github.com/settings/tokens).
 
 ### Ссылки
 * [Idea UI](https://www.jetbrains.com/help/idea/guided-tour-around-the-user-interface.html)
