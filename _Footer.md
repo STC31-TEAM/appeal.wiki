@@ -1,3 +1,2 @@
 **STC31-TEAM**  
-Appeal  
-Application
+Appeal application
