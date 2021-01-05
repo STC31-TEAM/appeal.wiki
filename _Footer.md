@@ -1,2 +1,2 @@
 **STC31-TEAM**  
-Appeal application
+_Appeal application on Spring Boot_
