@@ -1,4 +1,4 @@
-### Перечень UI компонентов используемых в приложении Appeal
+Перечень UI компонентов используемых в приложении Appeal
 * Thymeleaf
 * Bootstrap
 * Bootstrap-icons
