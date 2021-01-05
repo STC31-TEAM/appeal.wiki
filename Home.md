@@ -15,11 +15,11 @@
 7. Если ветка **feature-** больше не нужна, удалить.
 
 ### Важно помнить!
-Запрещено делать прямые коммиты в ветку **develop**, изменения загружать только через **pull request**
+Запрещено делать прямые коммиты в ветку **develop**, изменения загружать только через **pull request**.
 
 ### Авторизация git в idea
-Для авторизации аккаунта git используем [персональный токен](https://github.com/settings/tokens)
+Для авторизации аккаунта git используем [персональный токен](https://github.com/settings/tokens).
 
 ### Ссылки
-* [Idea UI](https://www.jetbrains.com/help/idea/guided-tour-around-the-user-interface.html)
+* [Idea UI](https://www.jetbrains.com/help/idea/guided-tour-around-the-user-interface.html).
 * Подробнее [о gitflow](https://bitworks.software/2019-03-12-gitflow-workflow.html).
